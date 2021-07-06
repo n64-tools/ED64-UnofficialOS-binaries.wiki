@@ -8,8 +8,6 @@
 * ~~Rev X5.0~~
 * ~~Rev X7.0~~
 
-## Region Switch
-
 
 ## SD Card layout
 ```
@@ -22,8 +20,4 @@ SD:
            -> emu:
            -> patcher:
 ```
-## Menu Structure
-Main Menu
-Options
-GameShark/Action Replay Cheats
 
