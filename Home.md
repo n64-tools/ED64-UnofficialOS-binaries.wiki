@@ -21,7 +21,7 @@ SD:
            -> cheats:
            -> emu:
            -> patcher:
-
+```
 ## Menu Structure
 Main Menu
 Options
