@@ -19,5 +19,10 @@ SD:
            -> cheats:
            -> emu:
            -> patcher:
+   -> ROM1.z64
+   -> ROM2.v64
+   -> ROM3.n64
+   -> ROM4.nes
+   -> ROM1.ips
 ```
 
