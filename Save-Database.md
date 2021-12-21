@@ -13,3 +13,5 @@ The Current ROM ID's that are automatically handled are:
         "SI", "HP", "EV", "MG", "GU", "SA", "VP", "A2", "WC", "T6", "HF", "PY", "FG", "FY", "D4", "D3",
         "B6", "MS", "IR", "UB", "GP", "G6", "IM", "RH", "AF", "TR", "GF", "TX", "WQ", "WZ"
 ```
+
+If you beleive that any of these are working incorrectly, or any are missing, please raise an issue and it will be looked into.
