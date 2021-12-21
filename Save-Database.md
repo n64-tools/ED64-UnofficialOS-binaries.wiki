@@ -1,4 +1,4 @@
-Internal Save Database
+#Internal Save Database
 
 The Current ROM ID's that are automatically handled are:
 ```
@@ -25,4 +25,6 @@ The following CRC's are also handled automatically:
 0xeb85ebc9 // DOUBUTSU BANCHOU (ANIMAL LEADER, Cubivore) - Contains no game ID
 ```
 
-If you beleive that any of these are working incorrectly, or any are missing, please raise an issue and it will be looked into.
+If you beleive that any of these are working incorrectly, or any retail/demo/beta ROM's are missing, please raise an issue and it will be looked into.
+
+Note, hacks are unlikely to be added.
