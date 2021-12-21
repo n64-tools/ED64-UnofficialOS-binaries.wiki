@@ -13,7 +13,7 @@ The Current ROM ID's that are automatically handled are:
         "SI", "HP", "EV", "MG", "GU", "SA", "VP", "A2", "WC", "T6", "HF", "PY", "FG", "FY", "D4", "D3",
         "B6", "MS", "IR", "UB", "GP", "G6", "IM", "RH", "AF", "TR", "GF", "TX", "WQ", "WZ"
 ```
-The ID: "DD" is also handled (recognised as a 64DD disk conversion ROM).
+~~The ID: `"DD"` is also handled (recognised as a 64DD disk conversion ROM).~~
 
 The following CRC's are also handled automatically:
 ```
