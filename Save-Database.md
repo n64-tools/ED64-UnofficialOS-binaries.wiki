@@ -21,8 +21,8 @@ The following CRC's are also handled automatically:
 0x0D93BA11 // kirby U
 0xce84793d // donkey kong f2
 0x4cbc3b56 // DMTJ 64DD game
-0x0dd4abab //DK Retail kiosk demo (shares ID with Dinosaur planet, but hacks are unlikely)!
-0xeb85ebc9 //DOUBUTSU BANCHOU (ANIMAL LEADER, Cubivore) - Contains no game ID
+0x0dd4abab // DK Retail kiosk demo (shares ID with Dinosaur planet, but hacks are unlikely)!
+0xeb85ebc9 // DOUBUTSU BANCHOU (ANIMAL LEADER, Cubivore) - Contains no game ID
 ```
 
 If you beleive that any of these are working incorrectly, or any are missing, please raise an issue and it will be looked into.
